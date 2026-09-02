@@ -8,8 +8,7 @@ import EntityIntelligence from './pages/EntityIntelligence';
 import VoiceIntelligence from './pages/VoiceIntelligence';
 import NetworkExplorer from './pages/NetworkExplorer';
 import CaseManagement from './pages/CaseManagement';
-import ModelPerformance from './pages/ModelPerformance';
-import ApiPlayground from './pages/ApiPlayground';
+
 
 export default function App() {
   const [currentTab, setTab] = useState('overview');
@@ -36,10 +35,7 @@ export default function App() {
         return <NetworkExplorer />;
       case 'cases':
         return <CaseManagement />;
-      case 'model':
-        return <ModelPerformance />;
-      case 'api-playground':
-        return <ApiPlayground />;
+
       default:
         return <Overview setTab={setTab} onInspectTransaction={handleInspectTransaction} />;
     }

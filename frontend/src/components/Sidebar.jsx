@@ -6,9 +6,7 @@ import {
   PhoneCall,
   Share2,
   FileCheck2,
-  Cpu,
-  Sliders,
-  Code2
+  Cpu
 } from 'lucide-react';
 
 export default function Sidebar({ currentTab, setTab, alertCount = 0 }) {
@@ -61,21 +59,8 @@ export default function Sidebar({ currentTab, setTab, alertCount = 0 }) {
       badge: alertCount > 0 ? alertCount : null,
       badgeClass: 'bg-[#FF4757]/20 text-[#FF4757] border-[#FF4757]/40'
     },
-    {
-      id: 'model',
-      label: 'Model Metrics',
-      icon: Sliders,
-      iconColor: 'text-[#EC4899]'
-    },
-    {
-      id: 'api-playground',
-      label: 'API Playground',
-      icon: Code2,
-      iconColor: 'text-[#1E90FF]',
-      badge: 'DEV',
-      badgeClass: 'bg-[#1E90FF]/20 text-[#1E90FF] border-[#1E90FF]/40'
-    },
   ];
+
 
   return (
     <aside className="w-64 bg-[#111827] border-r border-[#262F43] p-4 flex flex-col justify-between flex-shrink-0">
